@@ -1,7 +1,8 @@
 * Global
 *** $(val) 
-:: scans the dom list for the first matching element
+: scans the dom list for the first matching element
   - val : an html selector tag to find match a matching element
+    - test
 *** $$(val) : scans the dom list for all matching elements
     - val : an html selector tag to find match a matching element
 * Proxy
