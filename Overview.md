@@ -1,7 +1,7 @@
-# documentation:
-$(val) : scans the dom list for the first matching element
-    - val : an html selector tag to find match a matching element
-$$(val) : scans the dom list for all matching elements
+# documentation: \
+$(val) : scans the dom list for the first matching element \
+    - val : an html selector tag to find match a matching element \
+$$(val) : scans the dom list for all matching elements \
     - val : an html selector tag to find match a matching element
 #P Proxy
     - links : an inaccessible, scoped weakmap that only Proxy and Proxy² can access.
