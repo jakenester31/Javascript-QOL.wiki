@@ -1,4 +1,4 @@
-* Global:
+*** Global:
 $(val) : scans the dom list for the first matching element
     - val : an html selector tag to find match a matching element
 $$(val) : scans the dom list for all matching elements
@@ -9,7 +9,7 @@ $$(val) : scans the dom list for all matching elements
     - targetOf(proxy) : returns a reference to a proxies target or undefined if the object is not a proxy 
 Proxy² : a proxy placed on the proxy object for recording all existing proxies and checking if something is a proxy
     - construct : calls the standard proxy constructor and records all new proxies & their targets
-* Object
+** Object
 checkGroup(sign,func) : runs the function (of checks) with the default check value being the inputted sign
     -- tip : because sign acts as the default, there is no need to input a sign to each check function
     - sigh : the temporary value of check's default
