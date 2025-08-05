@@ -1,4 +1,4 @@
-* documentation:
+* Global:
 $(val) : scans the dom list for the first matching element
     - val : an html selector tag to find match a matching element
 $$(val) : scans the dom list for all matching elements
@@ -9,13 +9,13 @@ $$(val) : scans the dom list for all matching elements
     - targetOf(proxy) : returns a reference to a proxies target or undefined if the object is not a proxy 
 Proxy² : a proxy placed on the proxy object for recording all existing proxies and checking if something is a proxy
     - construct : calls the standard proxy constructor and records all new proxies & their targets
-#p Object
+* Object
 checkGroup(sign,func) : runs the function (of checks) with the default check value being the inputted sign
     -- tip : because sign acts as the default, there is no need to input a sign to each check function
     - sigh : the temporary value of check's default
     - func : a function containing check function(s)
 
-#p Object.prototype
+* Object.prototype
 entrify(name,func) : merges fromEntries and entries together
 entrify() : converts an object into a plain object
     - this : object to run function on
@@ -34,12 +34,12 @@ check(b,c) : uses default sign
     - sign : the conditional sign to use, ex. ===, >, <=, !=
     - b : the value(s) checking to this
     - c : the result(s) if true
-#p Array
+* Array
 new(length,map) : creates a new array using a map and length
     - length : the length of the new array
     - map(index) : the function used to determine each individual items value
         - index : the index of the current item being mapped
-#p Array.prototype
+* Array.prototype
 clearHoles() : removes empty slots in an array
     - this : the array (with empty slots) needing to be cleaned
 keySegregation() : creates an object containing the indexes and normal properties of an array
@@ -47,7 +47,7 @@ addNext(length,map) : adds new items to an Array using a function
     - length : the amount of items
     - map(last) : the function used to determine each new items value
         - last : the value of the item before
-#p Number.prototype
+* Number.prototype
 range(min,max,mode) : determines if this is within the range
     - this : the value being checked to see if its within the range
     - min : the minimum point in the range (can swap with max)
